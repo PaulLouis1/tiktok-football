@@ -1,5 +1,35 @@
 # Captions for new drafts (newest first)
 
+**Frosinone Calcio 3-0 Parma Calcio 1913** (Serie A)
+
+```
+Frosinone Calcio 3:0 Parma Calcio 1913 | Serie A Highlights #fussball #seriea
+```
+
+**1. FSV Mainz 05 2-1 1. FC Union Berlin** (Bundesliga)
+
+```
+1. FSV Mainz 05 2:1 1. FC Union Berlin | Bundesliga Highlights #fussball #bundesliga
+```
+
+**1. FC Köln 5-0 SV 07 Elversberg** (Bundesliga)
+
+```
+1. FC Köln 5:0 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
+```
+
+**SC Paderborn 07 8-1 FC Schalke 04** (Bundesliga)
+
+```
+SC Paderborn 07 8:1 FC Schalke 04 | Bundesliga Highlights #fussball #bundesliga
+```
+
+**Manchester United FC 0-4 Brentford FC** (Premier League)
+
+```
+Manchester United FC 0:4 Brentford FC | Premier League Highlights #fussball #premierleague
+```
+
 **Real Betis Balompié 0-1 Rayo Vallecano de Madrid** (La Liga)
 
 ```
@@ -208,34 +238,4 @@ Como 1907 2:0 Cagliari Calcio | Serie A Highlights #fussball #seriea
 
 ```
 FC Bayern München 1:1 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
-```
-
-**ES Troyes AC 3-1 Le Havre AC** (Ligue 1)
-
-```
-ES Troyes AC 3:1 Le Havre AC | Ligue 1 Highlights #fussball #ligue1
-```
-
-**Athletic Club 0-1 RCD Espanyol de Barcelona** (La Liga)
-
-```
-Athletic Club 0:1 RCD Espanyol de Barcelona | La Liga Highlights #fussball #laliga
-```
-
-**RB Leipzig 5-2 FC Augsburg** (Bundesliga)
-
-```
-RB Leipzig 5:2 FC Augsburg | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Borussia Dortmund 2-1 SV 07 Elversberg** (Bundesliga)
-
-```
-Borussia Dortmund 2:1 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
-```
-
-**SC Paderborn 07 2-2 Eintracht Frankfurt** (Bundesliga)
-
-```
-SC Paderborn 07 2:2 Eintracht Frankfurt | Bundesliga Highlights #fussball #bundesliga
 ```
