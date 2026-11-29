@@ -1,26 +1,6 @@
-12 neue beendete Spiele (offen insgesamt: 19); erledigt: 128
-IDs: [558513, 565867, 565874, 565866, 565868, 560655, 560652, 564767, 559612, 558514, 560653, 565870]
-Spiel 558513: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558513.mp4 (22.7 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6363622},"error":{"code":"ok","message":"","log_id":"202611290316193F62CE18546A43D6C16C"}}
-hochgeladen: v_inbox_file~v2.7713425552397322262 TIMEOUT
-Spiel 565867: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/BL1_565867.mp4 (21.2 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6007590},"error":{"code":"ok","message":"","log_id":"20261129031825EC722FD939E8381ABDAD"}}
-hochgeladen: v_inbox_file~v2.7713426694077614102 TIMEOUT
-Spiel 565874: 0:0, übersprungen
-Spiel 565866: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/BL1_565866.mp4 (22.9 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6454513},"error":{"code":"ok","message":"","log_id":"20261129032032494F87DDBDE97318D16D"}}
-hochgeladen: v_inbox_file~v2.7713426718018619414 TIMEOUT
-Spiel 565868: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/BL1_565868.mp4 (21.1 s)
-hochgeladen: v_inbox_file~v2.7713427341925468182 SEND_TO_USER_INBOX
-Spiel 560655: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560655.mp4 (21.6 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6158922},"error":{"code":"ok","message":"","log_id":"202611290323349F2F52D193627CCEA356"}}
-hochgeladen: v_inbox_file~v2.7713427719861651478 TIMEOUT
+12 neue beendete Spiele (offen insgesamt: 13); erledigt: 134
+IDs: [560652, 564767, 559612, 558514, 564759, 560653, 565870, 559613, 558518, 559620, 559614, 559617]
 Spiel 560652: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560652.mp4 (22.0 s)
-Fehler bei Spiel 560652: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"2026112903240678F5D4AF96EF15D51603"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560652.mp4 (22.2 s)
+Fehler bei Spiel 560652: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261129123012334E2ADF0F408F6B10FF"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
