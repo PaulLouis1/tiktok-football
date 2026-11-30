@@ -1,5 +1,35 @@
 # Captions for new drafts (newest first)
 
+**Udinese Calcio 1-0 ACF Fiorentina** (Serie A)
+
+```
+Udinese Calcio 1:0 ACF Fiorentina | Serie A Highlights #fussball #seriea
+```
+
+**Everton FC 1-1 Liverpool FC** (Premier League)
+
+```
+Everton FC 1:1 Liverpool FC | Premier League Highlights #fussball #premierleague
+```
+
+**Valencia CF 1-1 CA Osasuna** (La Liga)
+
+```
+Valencia CF 1:1 CA Osasuna | La Liga Highlights #fussball #laliga
+```
+
+**AJ Auxerre 0-2 Olympique de Marseille** (Ligue 1)
+
+```
+AJ Auxerre 0:2 Olympique de Marseille | Ligue 1 Highlights #fussball #ligue1
+```
+
+**Crystal Palace FC 2-3 Hull City AFC** (Premier League)
+
+```
+Crystal Palace FC 2:3 Hull City AFC | Premier League Highlights #fussball #premierleague
+```
+
 **Frosinone Calcio 3-0 Parma Calcio 1913** (Serie A)
 
 ```
@@ -208,34 +238,4 @@ US Sassuolo Calcio 0:2 Genoa CFC | Serie A Highlights #fussball #seriea
 
 ```
 SS Lazio 3:0 US Lecce | Serie A Highlights #fussball #seriea
-```
-
-**1. FC Union Berlin 1-5 RB Leipzig** (Bundesliga)
-
-```
-1. FC Union Berlin 1:5 RB Leipzig | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Manchester City FC 1-1 Fulham FC** (Premier League)
-
-```
-Manchester City FC 1:1 Fulham FC | Premier League Highlights #fussball #premierleague
-```
-
-**Deportivo Alavés 3-1 RC Deportivo La Coruña** (La Liga)
-
-```
-Deportivo Alavés 3:1 RC Deportivo La Coruña | La Liga Highlights #fussball #laliga
-```
-
-**Como 1907 2-0 Cagliari Calcio** (Serie A)
-
-```
-Como 1907 2:0 Cagliari Calcio | Serie A Highlights #fussball #seriea
-```
-
-**FC Bayern München 1-1 1. FC Köln** (Bundesliga)
-
-```
-FC Bayern München 1:1 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
 ```
