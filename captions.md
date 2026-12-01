@@ -1,5 +1,23 @@
 # Captions for new drafts (newest first)
 
+**US Lecce 1-2 Atalanta BC** (Serie A)
+
+```
+US Lecce 1:2 Atalanta BC | Serie A Highlights #fussball #seriea
+```
+
+**Cagliari Calcio 0-1 AC Milan** (Serie A)
+
+```
+Cagliari Calcio 0:1 AC Milan | Serie A Highlights #fussball #seriea
+```
+
+**Coventry City FC 2-0 Ipswich Town FC** (Premier League)
+
+```
+Coventry City FC 2:0 Ipswich Town FC | Premier League Highlights #fussball #premierleague
+```
+
 **Udinese Calcio 1-0 ACF Fiorentina** (Serie A)
 
 ```
@@ -220,22 +238,4 @@ FC Augsburg 3:1 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
 
 ```
 Real Racing Club de Santander 3:2 Real Sociedad de Fútbol | La Liga Highlights #fussball #laliga
-```
-
-**Paris FC 4-0 Angers SCO** (Ligue 1)
-
-```
-Paris FC 4:0 Angers SCO | Ligue 1 Highlights #fussball #ligue1
-```
-
-**US Sassuolo Calcio 0-2 Genoa CFC** (Serie A)
-
-```
-US Sassuolo Calcio 0:2 Genoa CFC | Serie A Highlights #fussball #seriea
-```
-
-**SS Lazio 3-0 US Lecce** (Serie A)
-
-```
-SS Lazio 3:0 US Lecce | Serie A Highlights #fussball #seriea
 ```

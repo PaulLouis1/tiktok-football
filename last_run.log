@@ -1,6 +1,15 @@
-3 neue beendete Spiele (offen insgesamt: 3); erledigt: 140
-IDs: [558516, 558510, 564763]
+4 neue beendete Spiele (offen insgesamt: 4); erledigt: 140
+IDs: [558516, 558510, 564763, 560668]
 Spiel 558516: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558516.mp4 (20.4 s)
-Fehler bei Spiel 558516: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"2026120104093681E5A18E78A27624671C"}}
-TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558516.mp4 (20.6 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":5778465},"error":{"code":"ok","message":"","log_id":"20261201230449DF9DF1FF9FDE3007E590"}}
+hochgeladen: v_inbox_file~v2.7714474924005853206 TIMEOUT
+Spiel 558510: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558510.mp4 (20.7 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":5808975},"error":{"code":"ok","message":"","log_id":"20261201230650A16275AF7EC30F0CA4EE"}}
+hochgeladen: v_inbox_file~v2.7714475345449371670 TIMEOUT
+Spiel 564763: 0:0, übersprungen
+Spiel 560668: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560668.mp4 (22.4 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6379984},"error":{"code":"ok","message":"","log_id":"2026120123091318AE397F3628CCE447F9"}}
+hochgeladen: v_inbox_file~v2.7714475835113572374 TIMEOUT
