@@ -1,5 +1,59 @@
 # Captions for new drafts (newest first)
 
+**Real Sociedad de Fútbol 0-4 Real Madrid CF** (La Liga)
+
+```
+Real Sociedad de Fútbol 0:4 Real Madrid CF | La Liga Highlights #fussball #laliga
+```
+
+**Manchester City FC 2-0 Leeds United FC** (Premier League)
+
+```
+Manchester City FC 2:0 Leeds United FC | Premier League Highlights #fussball #premierleague
+```
+
+**Hull City AFC 1-1 Nottingham Forest FC** (Premier League)
+
+```
+Hull City AFC 1:1 Nottingham Forest FC | Premier League Highlights #fussball #premierleague
+```
+
+**Liverpool FC 2-1 Sunderland AFC** (Premier League)
+
+```
+Liverpool FC 2:1 Sunderland AFC | Premier League Highlights #fussball #premierleague
+```
+
+**Chelsea FC 2-1 Crystal Palace FC** (Premier League)
+
+```
+Chelsea FC 2:1 Crystal Palace FC | Premier League Highlights #fussball #premierleague
+```
+
+**Aston Villa FC 2-1 Everton FC** (Premier League)
+
+```
+Aston Villa FC 2:1 Everton FC | Premier League Highlights #fussball #premierleague
+```
+
+**Newcastle United FC 2-1 Manchester United FC** (Premier League)
+
+```
+Newcastle United FC 2:1 Manchester United FC | Premier League Highlights #fussball #premierleague
+```
+
+**Brentford FC 1-1 Arsenal FC** (Premier League)
+
+```
+Brentford FC 1:1 Arsenal FC | Premier League Highlights #fussball #premierleague
+```
+
+**FC Barcelona 2-1 Club Atlético de Madrid** (La Liga)
+
+```
+FC Barcelona 2:1 Club Atlético de Madrid | La Liga Highlights #fussball #laliga
+```
+
 **US Lecce 1-2 Atalanta BC** (Serie A)
 
 ```
@@ -184,58 +238,4 @@ Manchester City FC 2:2 SSC Napoli | Champions League Highlights #fussball #champ
 
 ```
 Feyenoord Rotterdam 0:1 FC Porto | Champions League Highlights #fussball #championsleague
-```
-
-**AC Monza 3-0 ACF Fiorentina** (Serie A)
-
-```
-AC Monza 3:0 ACF Fiorentina | Serie A Highlights #fussball #seriea
-```
-
-**Levante UD 1-1 Elche CF** (La Liga)
-
-```
-Levante UD 1:1 Elche CF | La Liga Highlights #fussball #laliga
-```
-
-**Brentford FC 4-0 Everton FC** (Premier League)
-
-```
-Brentford FC 4:0 Everton FC | Premier League Highlights #fussball #premierleague
-```
-
-**Juventus FC 4-0 Venezia FC** (Serie A)
-
-```
-Juventus FC 4:0 Venezia FC | Serie A Highlights #fussball #seriea
-```
-
-**FC Barcelona 3-2 Villarreal CF** (La Liga)
-
-```
-FC Barcelona 3:2 Villarreal CF | La Liga Highlights #fussball #laliga
-```
-
-**Hull City AFC 2-0 Brighton & Hove Albion FC** (Premier League)
-
-```
-Hull City AFC 2:0 Brighton & Hove Albion FC | Premier League Highlights #fussball #premierleague
-```
-
-**Bologna FC 1909 1-1 Udinese Calcio** (Serie A)
-
-```
-Bologna FC 1909 1:1 Udinese Calcio | Serie A Highlights #fussball #seriea
-```
-
-**FC Augsburg 3-1 1. FSV Mainz 05** (Bundesliga)
-
-```
-FC Augsburg 3:1 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Real Racing Club de Santander 3-2 Real Sociedad de Fútbol** (La Liga)
-
-```
-Real Racing Club de Santander 3:2 Real Sociedad de Fútbol | La Liga Highlights #fussball #laliga
 ```
