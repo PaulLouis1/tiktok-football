@@ -1,5 +1,53 @@
 # Captions for new drafts (newest first)
 
+**Chelsea FC 3-0 Liverpool FC** (Premier League)
+
+```
+Chelsea FC 3:0 Liverpool FC | Premier League Highlights #fussball #premierleague
+```
+
+**Real Racing Club de Santander 1-2 RC Deportivo La Coruña** (La Liga)
+
+```
+Real Racing Club de Santander 1:2 RC Deportivo La Coruña | La Liga Highlights #fussball #laliga
+```
+
+**AC Monza 2-0 Como 1907** (Serie A)
+
+```
+AC Monza 2:0 Como 1907 | Serie A Highlights #fussball #seriea
+```
+
+**SC Freiburg 1-1 TSG 1899 Hoffenheim** (Bundesliga)
+
+```
+SC Freiburg 1:1 TSG 1899 Hoffenheim | Bundesliga Highlights #fussball #bundesliga
+```
+
+**1. FC Union Berlin 1-2 Hamburger SV** (Bundesliga)
+
+```
+1. FC Union Berlin 1:2 Hamburger SV | Bundesliga Highlights #fussball #bundesliga
+```
+
+**FC Augsburg 2-0 1. FC Köln** (Bundesliga)
+
+```
+FC Augsburg 2:0 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
+```
+
+**RB Leipzig 1-3 1. FSV Mainz 05** (Bundesliga)
+
+```
+RB Leipzig 1:3 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
+```
+
+**Bayer 04 Leverkusen 3-1 Borussia Mönchengladbach** (Bundesliga)
+
+```
+Bayer 04 Leverkusen 3:1 Borussia Mönchengladbach | Bundesliga Highlights #fussball #bundesliga
+```
+
 **FC Bayern München 1-0 SC Paderborn 07** (Bundesliga)
 
 ```
@@ -190,52 +238,4 @@ Nottingham Forest FC 3:2 Chelsea FC | Premier League Highlights #fussball #premi
 
 ```
 SK Slavia Praha 0:1 Villarreal CF | Champions League Highlights #fussball #championsleague
-```
-
-**Lille OSC 2-1 FC Bayern München** (Champions League)
-
-```
-Lille OSC 2:1 FC Bayern München | Champions League Highlights #fussball #championsleague
-```
-
-**FK Shakhtar Donetsk 0-1 Fenerbahçe SK** (Champions League)
-
-```
-FK Shakhtar Donetsk 0:1 Fenerbahçe SK | Champions League Highlights #fussball #championsleague
-```
-
-**Paris Saint-Germain FC 2-2 AS Roma** (Champions League)
-
-```
-Paris Saint-Germain FC 2:2 AS Roma | Champions League Highlights #fussball #championsleague
-```
-
-**Sporting Clube de Portugal 2-2 Manchester United FC** (Champions League)
-
-```
-Sporting Clube de Portugal 2:2 Manchester United FC | Champions League Highlights #fussball #championsleague
-```
-
-**Galatasaray SK 1-0 Aston Villa FC** (Champions League)
-
-```
-Galatasaray SK 1:0 Aston Villa FC | Champions League Highlights #fussball #championsleague
-```
-
-**FK Bodø/Glimt 1-0 LASK Linz** (Champions League)
-
-```
-FK Bodø/Glimt 1:0 LASK Linz | Champions League Highlights #fussball #championsleague
-```
-
-**Como 1907 1-0 PAE AEK** (Champions League)
-
-```
-Como 1907 1:0 PAE AEK | Champions League Highlights #fussball #championsleague
-```
-
-**ŠK Slovan Bratislava 0-2 Real Betis Balompié** (Champions League)
-
-```
-ŠK Slovan Bratislava 0:2 Real Betis Balompié | Champions League Highlights #fussball #championsleague
 ```
