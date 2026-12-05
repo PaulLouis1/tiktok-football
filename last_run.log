@@ -1,6 +1,18 @@
-1 neue beendete Spiele (offen insgesamt: 1); erledigt: 154
-IDs: [560662]
-Spiel 560662: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560662.mp4 (21.1 s)
-Fehler bei Spiel 560662: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"202612041925056C0D0836AEB032E65B96"}}
-TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
+4 neue beendete Spiele (offen insgesamt: 4); erledigt: 154
+IDs: [565882, 558502, 559609, 564770]
+Spiel 565882: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/BL1_565882.mp4 (22.0 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6177259},"error":{"code":"ok","message":"","log_id":"202612050204006BBE0D69B3F55E2FE9CC"}}
+hochgeladen: v_inbox_file~v2.7715634193283303427 TIMEOUT
+Spiel 558502: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558502.mp4 (21.4 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6005234},"error":{"code":"ok","message":"","log_id":"20261205020559F7016A221FB8F04512AB"}}
+hochgeladen: v_inbox_file~v2.7715634672671180822 TIMEOUT
+Spiel 559609: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559609.mp4 (21.5 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6055897},"error":{"code":"ok","message":"","log_id":"202612050207585CEC0BBCCBFCB838F728"}}
+hochgeladen: v_inbox_file~v2.7715635231088592918 TIMEOUT
+Spiel 564770: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PD_564770.mp4 (22.0 s)
+letzte Statusantwort: {"data":{"uploaded_bytes":6217112,"status":"PROCESSING_UPLOAD"},"error":{"code":"ok","message":"","log_id":"20261205021003E20D930B3BC7524053B8"}}
+hochgeladen: v_inbox_file~v2.7715635267306588162 TIMEOUT

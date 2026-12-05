@@ -1,5 +1,29 @@
 # Captions for new drafts (newest first)
 
+**FC Bayern München 1-0 SC Paderborn 07** (Bundesliga)
+
+```
+FC Bayern München 1:0 SC Paderborn 07 | Bundesliga Highlights #fussball #bundesliga
+```
+
+**Bologna FC 1909 1-0 AS Roma** (Serie A)
+
+```
+Bologna FC 1909 1:0 AS Roma | Serie A Highlights #fussball #seriea
+```
+
+**Toulouse FC 0-2 Paris Saint-Germain FC** (Ligue 1)
+
+```
+Toulouse FC 0:2 Paris Saint-Germain FC | Ligue 1 Highlights #fussball #ligue1
+```
+
+**Deportivo Alavés 2-2 RCD Espanyol de Barcelona** (La Liga)
+
+```
+Deportivo Alavés 2:2 RCD Espanyol de Barcelona | La Liga Highlights #fussball #laliga
+```
+
 **Real Sociedad de Fútbol 0-4 Real Madrid CF** (La Liga)
 
 ```
@@ -214,28 +238,4 @@ Como 1907 1:0 PAE AEK | Champions League Highlights #fussball #championsleague
 
 ```
 ŠK Slovan Bratislava 0:2 Real Betis Balompié | Champions League Highlights #fussball #championsleague
-```
-
-**Real Madrid CF 5-1 PSV** (Champions League)
-
-```
-Real Madrid CF 5:1 PSV | Champions League Highlights #fussball #championsleague
-```
-
-**RB Leipzig 3-1 Racing Club de Lens** (Champions League)
-
-```
-RB Leipzig 3:1 Racing Club de Lens | Champions League Highlights #fussball #championsleague
-```
-
-**Manchester City FC 2-2 SSC Napoli** (Champions League)
-
-```
-Manchester City FC 2:2 SSC Napoli | Champions League Highlights #fussball #championsleague
-```
-
-**Feyenoord Rotterdam 0-1 FC Porto** (Champions League)
-
-```
-Feyenoord Rotterdam 0:1 FC Porto | Champions League Highlights #fussball #championsleague
 ```
