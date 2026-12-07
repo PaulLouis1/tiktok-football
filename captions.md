@@ -1,5 +1,53 @@
 # Captions for new drafts (newest first)
 
+**Genoa CFC 2-2 Torino FC** (Serie A)
+
+```
+Genoa CFC 2:2 Torino FC | Serie A Highlights #fussball #seriea
+```
+
+**CA Osasuna 2-0 Elche CF** (La Liga)
+
+```
+CA Osasuna 2:0 Elche CF | La Liga Highlights #fussball #laliga
+```
+
+**Newcastle United FC 0-1 Sunderland AFC** (Premier League)
+
+```
+Newcastle United FC 0:1 Sunderland AFC | Premier League Highlights #fussball #premierleague
+```
+
+**ES Troyes AC 1-2 Olympique Lyonnais** (Ligue 1)
+
+```
+ES Troyes AC 1:2 Olympique Lyonnais | Ligue 1 Highlights #fussball #ligue1
+```
+
+**SS Lazio 2-2 Atalanta BC** (Serie A)
+
+```
+SS Lazio 2:2 Atalanta BC | Serie A Highlights #fussball #seriea
+```
+
+**Everton FC 2-2 Fulham FC** (Premier League)
+
+```
+Everton FC 2:2 Fulham FC | Premier League Highlights #fussball #premierleague
+```
+
+**FC Schalke 04 0-1 Borussia Dortmund** (Bundesliga)
+
+```
+FC Schalke 04 0:1 Borussia Dortmund | Bundesliga Highlights #fussball #bundesliga
+```
+
+**Athletic Club 1-1 Real Madrid CF** (La Liga)
+
+```
+Athletic Club 1:1 Real Madrid CF | La Liga Highlights #fussball #laliga
+```
+
 **Chelsea FC 3-0 Liverpool FC** (Premier League)
 
 ```
@@ -190,52 +238,4 @@ Frosinone Calcio 3:0 Parma Calcio 1913 | Serie A Highlights #fussball #seriea
 
 ```
 1. FC Köln 5:0 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
-```
-
-**SC Paderborn 07 8-1 FC Schalke 04** (Bundesliga)
-
-```
-SC Paderborn 07 8:1 FC Schalke 04 | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Manchester United FC 0-4 Brentford FC** (Premier League)
-
-```
-Manchester United FC 0:4 Brentford FC | Premier League Highlights #fussball #premierleague
-```
-
-**Real Betis Balompié 0-1 Rayo Vallecano de Madrid** (La Liga)
-
-```
-Real Betis Balompié 0:1 Rayo Vallecano de Madrid | La Liga Highlights #fussball #laliga
-```
-
-**SV Werder Bremen 3-3 Borussia Mönchengladbach** (Bundesliga)
-
-```
-SV Werder Bremen 3:3 Borussia Mönchengladbach | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Stade Brestois 29 1-0 Paris FC** (Ligue 1)
-
-```
-Stade Brestois 29 1:0 Paris FC | Ligue 1 Highlights #fussball #ligue1
-```
-
-**Levante UD 1-3 Real Racing Club de Santander** (La Liga)
-
-```
-Levante UD 1:3 Real Racing Club de Santander | La Liga Highlights #fussball #laliga
-```
-
-**Nottingham Forest FC 3-2 Chelsea FC** (Premier League)
-
-```
-Nottingham Forest FC 3:2 Chelsea FC | Premier League Highlights #fussball #premierleague
-```
-
-**SK Slavia Praha 0-1 Villarreal CF** (Champions League)
-
-```
-SK Slavia Praha 0:1 Villarreal CF | Champions League Highlights #fussball #championsleague
 ```
