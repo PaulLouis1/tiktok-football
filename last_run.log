@@ -1,37 +1,6 @@
-12 neue beendete Spiele (offen insgesamt: 16); erledigt: 166
-IDs: [558499, 564768, 560675, 559603, 558504, 560681, 565876, 564775, 559608, 560672, 565880, 558500]
-Spiel 558499: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558499.mp4 (21.9 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6114527},"error":{"code":"ok","message":"","log_id":"20261207000827796F6B77229318354BB1"}}
-hochgeladen: v_inbox_file~v2.7716346819197863959 TIMEOUT
-Spiel 564768: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PD_564768.mp4 (20.9 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":5942580},"error":{"code":"ok","message":"","log_id":"20261207001033A81B95AF3DCE3733D36C"}}
-hochgeladen: v_inbox_file~v2.7716347009188399126 TIMEOUT
-Spiel 560675: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560675.mp4 (21.3 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6079875},"error":{"code":"ok","message":"","log_id":"20261207001241827EC0E6ADE00E1F2DCE"}}
-hochgeladen: v_inbox_file~v2.7716347803299219478 TIMEOUT
-Spiel 559603: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559603.mp4 (22.3 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6314091},"error":{"code":"ok","message":"","log_id":"202612070014493668EC5EF0F548371EC6"}}
-hochgeladen: v_inbox_file~v2.7716348030395516950 TIMEOUT
-Spiel 558504: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558504.mp4 (21.2 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":5979153},"error":{"code":"ok","message":"","log_id":"20261207001649698AC08DA6F1ED2EAF2D"}}
-hochgeladen: v_inbox_file~v2.7716348392623982595 TIMEOUT
-Spiel 560681: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560681.mp4 (22.6 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6393108},"error":{"code":"ok","message":"","log_id":"20261207001852E1EE0FBEA5A0823E2175"}}
-hochgeladen: v_inbox_file~v2.7716348988156332054 TIMEOUT
-Spiel 565876: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/BL1_565876.mp4 (21.0 s)
-hochgeladen: v_inbox_file~v2.7716349594536167446 SEND_TO_USER_INBOX
-Spiel 564775: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PD_564775.mp4 (23.4 s)
-letzte Statusantwort: {"data":{"uploaded_bytes":6553533,"status":"PROCESSING_UPLOAD"},"error":{"code":"ok","message":"","log_id":"20261207002150996EB0FFC954B8328073"}}
-hochgeladen: v_inbox_file~v2.7716349957732829206 TIMEOUT
+8 neue beendete Spiele (offen insgesamt: 8); erledigt: 174
+IDs: [559608, 560672, 565880, 558500, 564774, 558505, 559607, 564771]
 Spiel 559608: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559608.mp4 (21.3 s)
-Fehler bei Spiel 559608: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261207002222AE55716BBB7BFC41BEAF"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559608.mp4 (21.4 s)
+Fehler bei Spiel 559608: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261207075653D8BE9A69307B535C0E7E"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
