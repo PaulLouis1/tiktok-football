@@ -1,6 +1,6 @@
 8 neue beendete Spiele (offen insgesamt: 8); erledigt: 174
-IDs: [559608, 560672, 565880, 558500, 564774, 558505, 559607, 564771]
+IDs: [559608, 560672, 565880, 558500, 564774, 559607, 558505, 564771]
 Spiel 559608: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559608.mp4 (21.4 s)
-Fehler bei Spiel 559608: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261207075653D8BE9A69307B535C0E7E"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559608.mp4 (21.5 s)
+Fehler bei Spiel 559608: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261207214534D8BE9A69307B530DF046"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
