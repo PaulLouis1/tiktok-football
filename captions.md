@@ -1,5 +1,23 @@
 # Captions for new drafts (newest first)
 
+**Venezia FC 2-1 US Sassuolo Calcio** (Serie A)
+
+```
+Venezia FC 2:1 US Sassuolo Calcio | Serie A Highlights #fussball #seriea
+```
+
+**ACF Fiorentina 3-1 Cagliari Calcio** (Serie A)
+
+```
+ACF Fiorentina 3:1 Cagliari Calcio | Serie A Highlights #fussball #seriea
+```
+
+**Sevilla FC 6-1 Málaga CF** (La Liga)
+
+```
+Sevilla FC 6:1 Málaga CF | La Liga Highlights #fussball #laliga
+```
+
 **Genoa CFC 2-2 Torino FC** (Serie A)
 
 ```
@@ -220,22 +238,4 @@ AJ Auxerre 0:2 Olympique de Marseille | Ligue 1 Highlights #fussball #ligue1
 
 ```
 Crystal Palace FC 2:3 Hull City AFC | Premier League Highlights #fussball #premierleague
-```
-
-**Frosinone Calcio 3-0 Parma Calcio 1913** (Serie A)
-
-```
-Frosinone Calcio 3:0 Parma Calcio 1913 | Serie A Highlights #fussball #seriea
-```
-
-**1. FSV Mainz 05 2-1 1. FC Union Berlin** (Bundesliga)
-
-```
-1. FSV Mainz 05 2:1 1. FC Union Berlin | Bundesliga Highlights #fussball #bundesliga
-```
-
-**1. FC Köln 5-0 SV 07 Elversberg** (Bundesliga)
-
-```
-1. FC Köln 5:0 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
 ```
