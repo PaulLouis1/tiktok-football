@@ -1,5 +1,17 @@
 # Captions for new drafts (newest first)
 
+**Viking FK 3-2 Feyenoord Rotterdam** (Champions League)
+
+```
+Viking FK 3:2 Feyenoord Rotterdam | Champions League Highlights #fussball #championsleague
+```
+
+**Villarreal CF 4-2 Sabah FK** (Champions League)
+
+```
+Villarreal CF 4:2 Sabah FK | Champions League Highlights #fussball #championsleague
+```
+
 **Venezia FC 2-1 US Sassuolo Calcio** (Serie A)
 
 ```
@@ -226,16 +238,4 @@ Everton FC 1:1 Liverpool FC | Premier League Highlights #fussball #premierleague
 
 ```
 Valencia CF 1:1 CA Osasuna | La Liga Highlights #fussball #laliga
-```
-
-**AJ Auxerre 0-2 Olympique de Marseille** (Ligue 1)
-
-```
-AJ Auxerre 0:2 Olympique de Marseille | Ligue 1 Highlights #fussball #ligue1
-```
-
-**Crystal Palace FC 2-3 Hull City AFC** (Premier League)
-
-```
-Crystal Palace FC 2:3 Hull City AFC | Premier League Highlights #fussball #premierleague
 ```
