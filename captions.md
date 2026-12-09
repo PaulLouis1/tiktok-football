@@ -1,5 +1,29 @@
 # Captions for new drafts (newest first)
 
+**Manchester United FC 1-1 RB Leipzig** (Champions League)
+
+```
+Manchester United FC 1:1 RB Leipzig | Champions League Highlights #fussball #championsleague
+```
+
+**Aston Villa FC 1-1 Paris Saint-Germain FC** (Champions League)
+
+```
+Aston Villa FC 1:1 Paris Saint-Germain FC | Champions League Highlights #fussball #championsleague
+```
+
+**SSC Napoli 2-1 Club Brugge KV** (Champions League)
+
+```
+SSC Napoli 2:1 Club Brugge KV | Champions League Highlights #fussball #championsleague
+```
+
+**FC Barcelona 2-1 Manchester City FC** (Champions League)
+
+```
+FC Barcelona 2:1 Manchester City FC | Champions League Highlights #fussball #championsleague
+```
+
 **Viking FK 3-2 Feyenoord Rotterdam** (Champions League)
 
 ```
@@ -214,28 +238,4 @@ US Lecce 1:2 Atalanta BC | Serie A Highlights #fussball #seriea
 
 ```
 Cagliari Calcio 0:1 AC Milan | Serie A Highlights #fussball #seriea
-```
-
-**Coventry City FC 2-0 Ipswich Town FC** (Premier League)
-
-```
-Coventry City FC 2:0 Ipswich Town FC | Premier League Highlights #fussball #premierleague
-```
-
-**Udinese Calcio 1-0 ACF Fiorentina** (Serie A)
-
-```
-Udinese Calcio 1:0 ACF Fiorentina | Serie A Highlights #fussball #seriea
-```
-
-**Everton FC 1-1 Liverpool FC** (Premier League)
-
-```
-Everton FC 1:1 Liverpool FC | Premier League Highlights #fussball #premierleague
-```
-
-**Valencia CF 1-1 CA Osasuna** (La Liga)
-
-```
-Valencia CF 1:1 CA Osasuna | La Liga Highlights #fussball #laliga
 ```

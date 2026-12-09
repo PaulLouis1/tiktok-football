@@ -1,12 +1,21 @@
-9 neue beendete Spiele (offen insgesamt: 9); erledigt: 177
-IDs: [575414, 575413, 575418, 575420, 575416, 575421, 575417, 575419, 575415]
-Spiel 575414: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575414.mp4 (11.7 s)
-hochgeladen: v_inbox_file~v2.7717159441032038422 SEND_TO_USER_INBOX
-Spiel 575413: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575413.mp4 (12.1 s)
-hochgeladen: v_inbox_file~v2.7717159631927953430 SEND_TO_USER_INBOX
+7 neue beendete Spiele (offen insgesamt: 7); erledigt: 179
+IDs: [575420, 575416, 575418, 575419, 575415, 575421, 575417]
+Spiel 575420: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575420.mp4 (12.2 s)
+hochgeladen: v_inbox_file~v2.7717378932009895938 SEND_TO_USER_INBOX
+Spiel 575416: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575416.mp4 (11.9 s)
+hochgeladen: v_inbox_file~v2.7717378958359349270 SEND_TO_USER_INBOX
 Spiel 575418: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575418.mp4 (12.9 s)
-Fehler bei Spiel 575418: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261209044355F79DA8771620B854362A"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575418.mp4 (12.8 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":3711063},"error":{"code":"ok","message":"","log_id":"20261209185519CE1E3BEF540C28EAFB87"}}
+hochgeladen: v_inbox_file~v2.7717379244619237398 TIMEOUT
+Spiel 575419: 0:0, übersprungen
+Spiel 575415: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575415.mp4 (11.8 s)
+letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":3454405},"error":{"code":"ok","message":"","log_id":"202612091857156096FF22B63FC3D7C1C6"}}
+hochgeladen: v_inbox_file~v2.7717378302785931286 TIMEOUT
+Spiel 575421: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/CL_575421.mp4 (14.0 s)
+Fehler bei Spiel 575421: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"202612091857396DD2CC575E6A95FF3709"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
