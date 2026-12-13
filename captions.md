@@ -1,5 +1,35 @@
 # Captions for new drafts (newest first)
 
+**Levante UD 3-3 Deportivo Alavés** (La Liga)
+
+```
+Levante UD 3:3 Deportivo Alavés | La Liga Highlights #fussball #laliga
+```
+
+**1. FC Köln 4-1 RB Leipzig** (Bundesliga)
+
+```
+1. FC Köln 4:1 RB Leipzig | Bundesliga Highlights #fussball #bundesliga
+```
+
+**Borussia Dortmund 4-2 FC Augsburg** (Bundesliga)
+
+```
+Borussia Dortmund 4:2 FC Augsburg | Bundesliga Highlights #fussball #bundesliga
+```
+
+**SC Paderborn 07 1-4 SV 07 Elversberg** (Bundesliga)
+
+```
+SC Paderborn 07 1:4 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
+```
+
+**VfB Stuttgart 2-1 1. FC Union Berlin** (Bundesliga)
+
+```
+VfB Stuttgart 2:1 1. FC Union Berlin | Bundesliga Highlights #fussball #bundesliga
+```
+
 **Manchester United FC 1-1 RB Leipzig** (Champions League)
 
 ```
@@ -208,34 +238,4 @@ Chelsea FC 2:1 Crystal Palace FC | Premier League Highlights #fussball #premierl
 
 ```
 Aston Villa FC 2:1 Everton FC | Premier League Highlights #fussball #premierleague
-```
-
-**Newcastle United FC 2-1 Manchester United FC** (Premier League)
-
-```
-Newcastle United FC 2:1 Manchester United FC | Premier League Highlights #fussball #premierleague
-```
-
-**Brentford FC 1-1 Arsenal FC** (Premier League)
-
-```
-Brentford FC 1:1 Arsenal FC | Premier League Highlights #fussball #premierleague
-```
-
-**FC Barcelona 2-1 Club Atlético de Madrid** (La Liga)
-
-```
-FC Barcelona 2:1 Club Atlético de Madrid | La Liga Highlights #fussball #laliga
-```
-
-**US Lecce 1-2 Atalanta BC** (Serie A)
-
-```
-US Lecce 1:2 Atalanta BC | Serie A Highlights #fussball #seriea
-```
-
-**Cagliari Calcio 0-1 AC Milan** (Serie A)
-
-```
-Cagliari Calcio 0:1 AC Milan | Serie A Highlights #fussball #seriea
 ```
