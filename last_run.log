@@ -1,22 +1,6 @@
-12 neue beendete Spiele (offen insgesamt: 19); erledigt: 191
-IDs: [558498, 564787, 560682, 559601, 558495, 560688, 560685, 565889, 564781, 559600, 565891, 560687]
-Spiel 558498: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558498.mp4 (21.9 s)
-hochgeladen: v_inbox_file~v2.7719029005126715414 SEND_TO_USER_INBOX
-Spiel 564787: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PD_564787.mp4 (22.0 s)
-hochgeladen: v_inbox_file~v2.7719029059803711510 SEND_TO_USER_INBOX
-Spiel 560682: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560682.mp4 (22.6 s)
-hochgeladen: v_inbox_file~v2.7719029189206214678 SEND_TO_USER_INBOX
-Spiel 559601: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/FL1_559601.mp4 (21.4 s)
-letzte Statusantwort: {"data":{"uploaded_bytes":6059230,"status":"PROCESSING_UPLOAD"},"error":{"code":"ok","message":"","log_id":"202612140540346F4F87DA1224FA8E7879"}}
-hochgeladen: v_inbox_file~v2.7719029229232506902 TIMEOUT
-Spiel 558495: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558495.mp4 (21.2 s)
-hochgeladen: v_inbox_file~v2.7719027357540976662 SEND_TO_USER_INBOX
-Spiel 560688: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560688.mp4 (22.7 s)
-Fehler bei Spiel 560688: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261214054156695F5BECF2D21599F00D"}}
+12 neue beendete Spiele (offen insgesamt: 18); erledigt: 196
+IDs: [560685, 560688, 565889, 564781, 559600, 565891, 560687, 558493, 564786, 565885, 560683, 559594]
+Spiel 560685: keine Tordaten, es wird ein Video ohne Tore erzeugt
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560685.mp4 (22.3 s)
+Fehler bei Spiel 560685: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261214232131187A0995A62BF44522C7"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
