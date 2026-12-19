@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**Sevilla FC 4-0 Real Racing Club de Santander** (La Liga)
+
+```
+Sevilla FC 4:0 Real Racing Club de Santander | La Liga Highlights #fussball #laliga
+```
+
 **Brentford FC 1-4 Newcastle United FC** (Premier League)
 
 ```
@@ -232,10 +238,4 @@ RB Leipzig 1:3 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
 
 ```
 Bayer 04 Leverkusen 3:1 Borussia Mönchengladbach | Bundesliga Highlights #fussball #bundesliga
-```
-
-**FC Bayern München 1-0 SC Paderborn 07** (Bundesliga)
-
-```
-FC Bayern München 1:0 SC Paderborn 07 | Bundesliga Highlights #fussball #bundesliga
 ```
