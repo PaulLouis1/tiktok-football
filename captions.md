@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**Brentford FC 1-4 Newcastle United FC** (Premier League)
+
+```
+Brentford FC 1:4 Newcastle United FC | Premier League Highlights #fussball #premierleague
+```
+
 **FC Bayern München 2-0 SV Werder Bremen** (Bundesliga)
 
 ```
@@ -232,10 +238,4 @@ Bayer 04 Leverkusen 3:1 Borussia Mönchengladbach | Bundesliga Highlights #fussb
 
 ```
 FC Bayern München 1:0 SC Paderborn 07 | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Bologna FC 1909 1-0 AS Roma** (Serie A)
-
-```
-Bologna FC 1909 1:0 AS Roma | Serie A Highlights #fussball #seriea
 ```
