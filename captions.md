@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**US Sassuolo Calcio 4-1 Parma Calcio 1913** (Serie A)
+
+```
+US Sassuolo Calcio 4:1 Parma Calcio 1913 | Serie A Highlights #fussball #seriea
+```
+
 **Sevilla FC 4-0 Real Racing Club de Santander** (La Liga)
 
 ```
@@ -232,10 +238,4 @@ FC Augsburg 2:0 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
 
 ```
 RB Leipzig 1:3 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Bayer 04 Leverkusen 3-1 Borussia Mönchengladbach** (Bundesliga)
-
-```
-Bayer 04 Leverkusen 3:1 Borussia Mönchengladbach | Bundesliga Highlights #fussball #bundesliga
 ```
