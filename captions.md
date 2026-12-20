@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**FC Augsburg 3-2 SC Paderborn 07** (Bundesliga)
+
+```
+FC Augsburg 3:2 SC Paderborn 07 | Bundesliga Highlights #fussball #bundesliga
+```
+
 **SV 07 Elversberg 1-1 Hamburger SV** (Bundesliga)
 
 ```
@@ -232,10 +238,4 @@ Real Racing Club de Santander 1:2 RC Deportivo La Coruña | La Liga Highlights #
 
 ```
 AC Monza 2:0 Como 1907 | Serie A Highlights #fussball #seriea
-```
-
-**SC Freiburg 1-1 TSG 1899 Hoffenheim** (Bundesliga)
-
-```
-SC Freiburg 1:1 TSG 1899 Hoffenheim | Bundesliga Highlights #fussball #bundesliga
 ```
