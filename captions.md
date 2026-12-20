@@ -1,5 +1,17 @@
 # Captions for new drafts (newest first)
 
+**Bayer 04 Leverkusen 4-1 Eintracht Frankfurt** (Bundesliga)
+
+```
+Bayer 04 Leverkusen 4:1 Eintracht Frankfurt | Bundesliga Highlights #fussball #bundesliga
+```
+
+**1. FSV Mainz 05 2-2 1. FC Köln** (Bundesliga)
+
+```
+1. FSV Mainz 05 2:2 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
+```
+
 **US Sassuolo Calcio 4-1 Parma Calcio 1913** (Serie A)
 
 ```
@@ -226,16 +238,4 @@ SC Freiburg 1:1 TSG 1899 Hoffenheim | Bundesliga Highlights #fussball #bundeslig
 
 ```
 1. FC Union Berlin 1:2 Hamburger SV | Bundesliga Highlights #fussball #bundesliga
-```
-
-**FC Augsburg 2-0 1. FC Köln** (Bundesliga)
-
-```
-FC Augsburg 2:0 1. FC Köln | Bundesliga Highlights #fussball #bundesliga
-```
-
-**RB Leipzig 1-3 1. FSV Mainz 05** (Bundesliga)
-
-```
-RB Leipzig 1:3 1. FSV Mainz 05 | Bundesliga Highlights #fussball #bundesliga
 ```
