@@ -1,5 +1,23 @@
 # Captions for new drafts (newest first)
 
+**ACF Fiorentina 1-3 Bologna FC 1909** (Serie A)
+
+```
+ACF Fiorentina 1:3 Bologna FC 1909 | Serie A Highlights #fussball #seriea
+```
+
+**Rayo Vallecano de Madrid 3-2 Málaga CF** (La Liga)
+
+```
+Rayo Vallecano de Madrid 3:2 Málaga CF | La Liga Highlights #fussball #laliga
+```
+
+**Venezia FC 1-2 AC Monza** (Serie A)
+
+```
+Venezia FC 1:2 AC Monza | Serie A Highlights #fussball #seriea
+```
+
 **FC Augsburg 3-2 SC Paderborn 07** (Bundesliga)
 
 ```
@@ -220,22 +238,4 @@ FC Schalke 04 0:1 Borussia Dortmund | Bundesliga Highlights #fussball #bundeslig
 
 ```
 Athletic Club 1:1 Real Madrid CF | La Liga Highlights #fussball #laliga
-```
-
-**Chelsea FC 3-0 Liverpool FC** (Premier League)
-
-```
-Chelsea FC 3:0 Liverpool FC | Premier League Highlights #fussball #premierleague
-```
-
-**Real Racing Club de Santander 1-2 RC Deportivo La Coruña** (La Liga)
-
-```
-Real Racing Club de Santander 1:2 RC Deportivo La Coruña | La Liga Highlights #fussball #laliga
-```
-
-**AC Monza 2-0 Como 1907** (Serie A)
-
-```
-AC Monza 2:0 Como 1907 | Serie A Highlights #fussball #seriea
 ```
