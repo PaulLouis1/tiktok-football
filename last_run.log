@@ -1,15 +1,6 @@
-12 neue beendete Spiele (offen insgesamt: 17); erledigt: 206
-IDs: [558484, 564795, 558488, 560694, 558487, 560693, 560697, 565897, 564794, 560699, 565900, 558485]
-Spiel 558484: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558484.mp4 (21.8 s)
-hochgeladen: v_inbox_file~v2.7721650344836679702 SEND_TO_USER_INBOX
-Spiel 564795: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PD_564795.mp4 (23.3 s)
-hochgeladen: v_inbox_file~v2.7721650468048619542 SEND_TO_USER_INBOX
-Spiel 558488: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/SA_558488.mp4 (23.0 s)
-hochgeladen: v_inbox_file~v2.7721650978323253270 SEND_TO_USER_INBOX
+12 neue beendete Spiele (offen insgesamt: 14); erledigt: 209
+IDs: [560694, 558487, 560693, 560697, 565897, 564794, 560699, 565900, 558485, 564789, 564790, 565893]
 Spiel 560694: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560694.mp4 (21.7 s)
-Fehler bei Spiel 560694: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261221071127F2B73974C1A0F757C31C"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560694.mp4 (21.8 s)
+Fehler bei Spiel 560694: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"2026122117094934F8C989F022DB04EF23"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
