@@ -1,5 +1,17 @@
 # Captions for new drafts (newest first)
 
+**Nottingham Forest FC 2-1 Everton FC** (Premier League)
+
+```
+Nottingham Forest FC 2:1 Everton FC | Premier League Highlights #fussball #premierleague
+```
+
+**Brighton & Hove Albion FC 4-0 Ipswich Town FC** (Premier League)
+
+```
+Brighton & Hove Albion FC 4:0 Ipswich Town FC | Premier League Highlights #fussball #premierleague
+```
+
 **ACF Fiorentina 1-3 Bologna FC 1909** (Serie A)
 
 ```
@@ -226,16 +238,4 @@ SS Lazio 2:2 Atalanta BC | Serie A Highlights #fussball #seriea
 
 ```
 Everton FC 2:2 Fulham FC | Premier League Highlights #fussball #premierleague
-```
-
-**FC Schalke 04 0-1 Borussia Dortmund** (Bundesliga)
-
-```
-FC Schalke 04 0:1 Borussia Dortmund | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Athletic Club 1-1 Real Madrid CF** (La Liga)
-
-```
-Athletic Club 1:1 Real Madrid CF | La Liga Highlights #fussball #laliga
 ```
