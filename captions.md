@@ -1,5 +1,17 @@
 # Captions for new drafts (newest first)
 
+**Chelsea FC 0-2 Aston Villa FC** (Premier League)
+
+```
+Chelsea FC 0:2 Aston Villa FC | Premier League Highlights #fussball #premierleague
+```
+
+**Athletic Club 2-1 Real Betis Balompié** (La Liga)
+
+```
+Athletic Club 2:1 Real Betis Balompié | La Liga Highlights #fussball #laliga
+```
+
 **Nottingham Forest FC 2-1 Everton FC** (Premier League)
 
 ```
@@ -226,16 +238,4 @@ Newcastle United FC 0:1 Sunderland AFC | Premier League Highlights #fussball #pr
 
 ```
 ES Troyes AC 1:2 Olympique Lyonnais | Ligue 1 Highlights #fussball #ligue1
-```
-
-**SS Lazio 2-2 Atalanta BC** (Serie A)
-
-```
-SS Lazio 2:2 Atalanta BC | Serie A Highlights #fussball #seriea
-```
-
-**Everton FC 2-2 Fulham FC** (Premier League)
-
-```
-Everton FC 2:2 Fulham FC | Premier League Highlights #fussball #premierleague
 ```
