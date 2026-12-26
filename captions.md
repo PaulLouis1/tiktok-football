@@ -1,5 +1,29 @@
 # Captions for new drafts (newest first)
 
+**Aston Villa FC 2-0 Leeds United FC** (Premier League)
+
+```
+Aston Villa FC 2:0 Leeds United FC | Premier League Highlights #fussball #premierleague
+```
+
+**Tottenham Hotspur FC 1-0 AFC Bournemouth** (Premier League)
+
+```
+Tottenham Hotspur FC 1:0 AFC Bournemouth | Premier League Highlights #fussball #premierleague
+```
+
+**Everton FC 0-2 Sunderland AFC** (Premier League)
+
+```
+Everton FC 0:2 Sunderland AFC | Premier League Highlights #fussball #premierleague
+```
+
+**Fulham FC 0-4 Brighton & Hove Albion FC** (Premier League)
+
+```
+Fulham FC 0:4 Brighton & Hove Albion FC | Premier League Highlights #fussball #premierleague
+```
+
 **Chelsea FC 0-2 Aston Villa FC** (Premier League)
 
 ```
@@ -214,28 +238,4 @@ ACF Fiorentina 3:1 Cagliari Calcio | Serie A Highlights #fussball #seriea
 
 ```
 Sevilla FC 6:1 Málaga CF | La Liga Highlights #fussball #laliga
-```
-
-**Genoa CFC 2-2 Torino FC** (Serie A)
-
-```
-Genoa CFC 2:2 Torino FC | Serie A Highlights #fussball #seriea
-```
-
-**CA Osasuna 2-0 Elche CF** (La Liga)
-
-```
-CA Osasuna 2:0 Elche CF | La Liga Highlights #fussball #laliga
-```
-
-**Newcastle United FC 0-1 Sunderland AFC** (Premier League)
-
-```
-Newcastle United FC 0:1 Sunderland AFC | Premier League Highlights #fussball #premierleague
-```
-
-**ES Troyes AC 1-2 Olympique Lyonnais** (Ligue 1)
-
-```
-ES Troyes AC 1:2 Olympique Lyonnais | Ligue 1 Highlights #fussball #ligue1
 ```
