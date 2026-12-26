@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**Hull City AFC 1-1 Liverpool FC** (Premier League)
+
+```
+Hull City AFC 1:1 Liverpool FC | Premier League Highlights #fussball #premierleague
+```
+
 **Aston Villa FC 2-0 Leeds United FC** (Premier League)
 
 ```
@@ -232,10 +238,4 @@ Venezia FC 2:1 US Sassuolo Calcio | Serie A Highlights #fussball #seriea
 
 ```
 ACF Fiorentina 3:1 Cagliari Calcio | Serie A Highlights #fussball #seriea
-```
-
-**Sevilla FC 6-1 Málaga CF** (La Liga)
-
-```
-Sevilla FC 6:1 Málaga CF | La Liga Highlights #fussball #laliga
 ```
