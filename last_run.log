@@ -2,5 +2,5 @@
 IDs: [560707]
 Spiel 560707: keine Tordaten, es wird ein Video ohne Tore erzeugt
 gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560707.mp4 (21.7 s)
-Fehler bei Spiel 560707: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261227022825FFAB6CD3D0FB0ABE4C17"}}
+Fehler bei Spiel 560707: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"202612270922167C6EEEE208F493E3E995"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
