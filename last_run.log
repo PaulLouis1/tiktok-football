@@ -1,6 +1,5 @@
-2 neue beendete Spiele (offen insgesamt: 2); erledigt: 219
-IDs: [560707, 560706]
+1 neue beendete Spiele (offen insgesamt: 1); erledigt: 219
+IDs: [560707]
 Spiel 560707: keine Tordaten, es wird ein Video ohne Tore erzeugt
 gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560707.mp4 (21.5 s)
-Fehler bei Spiel 560707: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"202612271634358806388CD4A138201DFD"}}
-TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
+hochgeladen: v_inbox_file~v2.7724090895196260374 SEND_TO_USER_INBOX

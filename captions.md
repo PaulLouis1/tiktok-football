@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**Newcastle United FC 1-2 Manchester City FC** (Premier League)
+
+```
+Newcastle United FC 1:2 Manchester City FC | Premier League Highlights #fussball #premierleague
+```
+
 **Hull City AFC 1-1 Liverpool FC** (Premier League)
 
 ```
@@ -232,10 +238,4 @@ Villarreal CF 4:2 Sabah FK | Champions League Highlights #fussball #championslea
 
 ```
 Venezia FC 2:1 US Sassuolo Calcio | Serie A Highlights #fussball #seriea
-```
-
-**ACF Fiorentina 3-1 Cagliari Calcio** (Serie A)
-
-```
-ACF Fiorentina 3:1 Cagliari Calcio | Serie A Highlights #fussball #seriea
 ```
