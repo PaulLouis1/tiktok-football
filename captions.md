@@ -1,5 +1,23 @@
 # Captions for new drafts (newest first)
 
+**Coventry City FC 1-3 Chelsea FC** (Premier League)
+
+```
+Coventry City FC 1:3 Chelsea FC | Premier League Highlights #fussball #premierleague
+```
+
+**Manchester United FC 2-0 Nottingham Forest FC** (Premier League)
+
+```
+Manchester United FC 2:0 Nottingham Forest FC | Premier League Highlights #fussball #premierleague
+```
+
+**Crystal Palace FC 1-1 Arsenal FC** (Premier League)
+
+```
+Crystal Palace FC 1:1 Arsenal FC | Premier League Highlights #fussball #premierleague
+```
+
 **Newcastle United FC 1-2 Manchester City FC** (Premier League)
 
 ```
@@ -220,22 +238,4 @@ SSC Napoli 2:1 Club Brugge KV | Champions League Highlights #fussball #champions
 
 ```
 FC Barcelona 2:1 Manchester City FC | Champions League Highlights #fussball #championsleague
-```
-
-**Viking FK 3-2 Feyenoord Rotterdam** (Champions League)
-
-```
-Viking FK 3:2 Feyenoord Rotterdam | Champions League Highlights #fussball #championsleague
-```
-
-**Villarreal CF 4-2 Sabah FK** (Champions League)
-
-```
-Villarreal CF 4:2 Sabah FK | Champions League Highlights #fussball #championsleague
-```
-
-**Venezia FC 2-1 US Sassuolo Calcio** (Serie A)
-
-```
-Venezia FC 2:1 US Sassuolo Calcio | Serie A Highlights #fussball #seriea
 ```
