@@ -1,5 +1,17 @@
 # Captions for new drafts (newest first)
 
+**Hull City AFC 0-5 Leeds United FC** (Premier League)
+
+```
+Hull City AFC 0:5 Leeds United FC | Premier League Highlights #fussball #premierleague
+```
+
+**Tottenham Hotspur FC 1-1 Brighton & Hove Albion FC** (Premier League)
+
+```
+Tottenham Hotspur FC 1:1 Brighton & Hove Albion FC | Premier League Highlights #fussball #premierleague
+```
+
 **Coventry City FC 1-3 Chelsea FC** (Premier League)
 
 ```
@@ -226,16 +238,4 @@ Manchester United FC 1:1 RB Leipzig | Champions League Highlights #fussball #cha
 
 ```
 Aston Villa FC 1:1 Paris Saint-Germain FC | Champions League Highlights #fussball #championsleague
-```
-
-**SSC Napoli 2-1 Club Brugge KV** (Champions League)
-
-```
-SSC Napoli 2:1 Club Brugge KV | Champions League Highlights #fussball #championsleague
-```
-
-**FC Barcelona 2-1 Manchester City FC** (Champions League)
-
-```
-FC Barcelona 2:1 Manchester City FC | Champions League Highlights #fussball #championsleague
 ```
