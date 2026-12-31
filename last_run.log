@@ -1,22 +1,6 @@
-7 neue beendete Spiele (offen insgesamt: 7); erledigt: 226
-IDs: [560712, 560721, 560717, 560713, 560715, 560714, 560718]
-Spiel 560712: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560712.mp4 (20.9 s)
-hochgeladen: v_inbox_file~v2.7725260560186542103 SEND_TO_USER_INBOX
-Spiel 560721: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560721.mp4 (22.8 s)
-letzte Statusantwort: {"data":{"status":"PROCESSING_UPLOAD","uploaded_bytes":6475788},"error":{"code":"ok","message":"","log_id":"202612310040323BE384A00055DFE5E53A"}}
-hochgeladen: v_inbox_file~v2.7725260531342444566 TIMEOUT
-Spiel 560717: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560717.mp4 (21.3 s)
-hochgeladen: v_inbox_file~v2.7725261348958963734 SEND_TO_USER_INBOX
-Spiel 560713: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560713.mp4 (22.2 s)
-hochgeladen: v_inbox_file~v2.7725261476714235926 SEND_TO_USER_INBOX
-Spiel 560715: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560715.mp4 (22.0 s)
-hochgeladen: v_inbox_file~v2.7725261706087254038 SEND_TO_USER_INBOX
+2 neue beendete Spiele (offen insgesamt: 2); erledigt: 231
+IDs: [560714, 560718]
 Spiel 560714: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560714.mp4 (22.0 s)
-Fehler bei Spiel 560714: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261231004256510F20DB41A5DAF9B059"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560714.mp4 (21.7 s)
+Fehler bei Spiel 560714: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261231075421E451D6665B47362D309C"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
