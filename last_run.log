@@ -1,6 +1,6 @@
 2 neue beendete Spiele (offen insgesamt: 2); erledigt: 231
 IDs: [560714, 560718]
 Spiel 560714: keine Tordaten, es wird ein Video ohne Tore erzeugt
-gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560714.mp4 (21.7 s)
-Fehler bei Spiel 560714: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"20261231075421E451D6665B47362D309C"}}
+gerendert: /home/runner/work/tiktok-football/tiktok-football/output/PL_560714.mp4 (22.0 s)
+Fehler bei Spiel 560714: 400 post/publish/inbox/video/init/: {"error":{"code":"spam_risk_too_many_pending_share","message":"spam_risk_too_many_pending_share","log_id":"202612311618453B0261185F6F6D92B5D8"}}
 TikTok-Limit für offene Entwürfe erreicht; weitere Spiele beim nächsten Lauf.
