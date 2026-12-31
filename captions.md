@@ -1,5 +1,35 @@
 # Captions for new drafts (newest first)
 
+**Fulham FC 1-2 Arsenal FC** (Premier League)
+
+```
+Fulham FC 1:2 Arsenal FC | Premier League Highlights #fussball #premierleague
+```
+
+**Crystal Palace FC 0-2 AFC Bournemouth** (Premier League)
+
+```
+Crystal Palace FC 0:2 AFC Bournemouth | Premier League Highlights #fussball #premierleague
+```
+
+**Manchester United FC 2-0 Sunderland AFC** (Premier League)
+
+```
+Manchester United FC 2:0 Sunderland AFC | Premier League Highlights #fussball #premierleague
+```
+
+**Coventry City FC 1-3 Brentford FC** (Premier League)
+
+```
+Coventry City FC 1:3 Brentford FC | Premier League Highlights #fussball #premierleague
+```
+
+**Newcastle United FC 2-2 Nottingham Forest FC** (Premier League)
+
+```
+Newcastle United FC 2:2 Nottingham Forest FC | Premier League Highlights #fussball #premierleague
+```
+
 **Hull City AFC 0-5 Leeds United FC** (Premier League)
 
 ```
@@ -208,34 +238,4 @@ Levante UD 3:3 Deportivo Alavés | La Liga Highlights #fussball #laliga
 
 ```
 1. FC Köln 4:1 RB Leipzig | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Borussia Dortmund 4-2 FC Augsburg** (Bundesliga)
-
-```
-Borussia Dortmund 4:2 FC Augsburg | Bundesliga Highlights #fussball #bundesliga
-```
-
-**SC Paderborn 07 1-4 SV 07 Elversberg** (Bundesliga)
-
-```
-SC Paderborn 07 1:4 SV 07 Elversberg | Bundesliga Highlights #fussball #bundesliga
-```
-
-**VfB Stuttgart 2-1 1. FC Union Berlin** (Bundesliga)
-
-```
-VfB Stuttgart 2:1 1. FC Union Berlin | Bundesliga Highlights #fussball #bundesliga
-```
-
-**Manchester United FC 1-1 RB Leipzig** (Champions League)
-
-```
-Manchester United FC 1:1 RB Leipzig | Champions League Highlights #fussball #championsleague
-```
-
-**Aston Villa FC 1-1 Paris Saint-Germain FC** (Champions League)
-
-```
-Aston Villa FC 1:1 Paris Saint-Germain FC | Champions League Highlights #fussball #championsleague
 ```
