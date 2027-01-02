@@ -1,5 +1,11 @@
 # Captions for new drafts (newest first)
 
+**Leeds United FC 3-1 Everton FC** (Premier League)
+
+```
+Leeds United FC 3:1 Everton FC | Premier League Highlights #fussball #premierleague
+```
+
 **Fulham FC 1-2 Arsenal FC** (Premier League)
 
 ```
@@ -232,10 +238,4 @@ FC Internazionale Milano 3:3 Torino FC | Serie A Highlights #fussball #seriea
 
 ```
 Levante UD 3:3 Deportivo Alavés | La Liga Highlights #fussball #laliga
-```
-
-**1. FC Köln 4-1 RB Leipzig** (Bundesliga)
-
-```
-1. FC Köln 4:1 RB Leipzig | Bundesliga Highlights #fussball #bundesliga
 ```
